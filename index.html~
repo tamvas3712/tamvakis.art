@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paintings - Tamvakis Art</title>
+<link rel="canonical" href="https://tamvakis.art/">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wide"><div class="brand"><a href="index.html"><img src="assets/logo.jpg" alt="Tamvakis Art logo" width="64" height="64"></a><a class="title" href="index.html">Tamvakis Art</a></div>
+<nav aria-label="Main"><ul>
+<li class="sub"><a href="bio.html">Bio</a><button type="button" aria-label="Show Bio submenu" aria-expanded="false"><svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><ul>
+<li><a href="contact.html">Contact</a></li></ul></li>
+<li><a href="installations.html">Installations</a></li>
+<li><a href="italfarmaco.html">Italfarmaco flowers</a></li>
+<li><a href="index.html" aria-current="page">Paintings</a></li>
+<li><a href="toys.html">Toys</a></li>
+</ul></nav></header>
+<main id="main" class="wide">
+<h1>Paintings</h1>
+<hr>
+<div class="content">
+
+<figure class="fig fig-wide"><img alt="" height="1495" loading="lazy" src="assets/images/4pillarsForm.jpg" width="3886"/></figure>
+<p class="center">&ldquo;form&rdquo;, acrylics on canvas, Athens 2026<br/>part of &ldquo;4 pillars&rdquo;,<a href="italfarmaco.html">Italfarmaco collection</a>.</p>
+<figure class="fig fig-wide"><img alt="" height="1495" loading="lazy" src="assets/images/monstersHair.jpg" width="3886"/></figure>
+<p class="center">&ldquo;Monster's hair&rdquo;, acrylics on canvas, Athens 2025<br/>part of the <a href="italfarmaco.html">Italfarmaco collection</a>.</p>
+<p class="center">&ndash;</p>
+<figure class="fig fig-wide"><img alt="" height="1495" loading="lazy" src="assets/images/assemblyVector1.jpg" width="3886"/></figure>
+<p class="center">&ldquo;Assembly Vector 1&rdquo;, acrylics on canvas, Athens 2025<br/>part of the <a href="italfarmaco.html">Italfarmaco collection</a>.</p>
+<p class="center">&ndash;</p>
+<figure class="fig fig-wide"><img alt="" height="1495" loading="lazy" src="assets/images/9entheogens.jpg" width="3886"/></figure>
+<p class="center">&ldquo;9 entheogens&rdquo;, acrylics on canvas, Athens 2025<br/>part of the <a href="italfarmaco.html">Italfarmaco collection</a>.</p>
+<p class="center">&ndash;</p>
+<figure class="fig fig-wide"><img alt="" height="1495" loading="lazy" src="assets/images/marryMeMidnight.jpg" width="3886"/></figure>
+<p class="center">&ldquo;Marry me midnight&rdquo;, acrylics on canvas, Athens 2025<br/>part of the <a href="italfarmaco.html">Italfarmaco collection</a>.</p>
+<p class="center">&ndash;</p>
+<figure class="fig fig-wide"><img alt="" height="606" loading="lazy" src="assets/images/triangle.jpg" width="1024"/></figure>
+<p class="center">&ldquo;Triangle&rdquo;, acrylics on canvas, Athens, 2022</p>
+<p class="center">&ndash;</p>
+<figure class="fig fig-wide"><img alt="" height="412" loading="lazy" src="assets/images/selfieCommittee.jpg" width="1024"/></figure>
+<p class="center">&ldquo;The Selfie Committee&rdquo;, 2018-2021, Cambridge UK. Collage of printed selfportraits, acrylics, phrases trouv&eacute;es.</p>
+<p class="center">The artists benchmark your work for your benefit.</p>
+<p class="center">&ndash;</p>
+<figure class="fig fig-wide"><img alt="" height="768" loading="lazy" src="assets/images/flowerMeadows.jpg" width="1024"/></figure>
+<p class="center">&ldquo;flower meadows&rdquo;, 4 of a total of 7 paintings displayed together in the Sainsbury Lab, Cambridge University 2020. Made in Norwich, UK, 2017. Acrylics on paper canvas.</p>
+<figure class="fig"><img alt="" height="1024" loading="lazy" src="assets/images/flowersOrange.jpg" width="770"/></figure>
+<p class="center">Every painting is unique.</p>
+<figure class="fig"><img alt="" height="1024" loading="lazy" src="assets/images/flowersGred.jpg" width="768"/></figure>
+<p class="center">Every flower is unique as well.</p>
+<p class="center">Possible allegories include how its impossible to know what is in a lover&rsquo;s soul. Minds are Turing complete after all, meaning they can be anything they want.</p>
+<p class="center">Care was given to depict possible biology of different spatial scales. Each painting focuses on different themes, for example biologic patterning of Reaction Diffusion models. </p>
+<figure class="gallery portrait">
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl1.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl2.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl3.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl4.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl5.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl6.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl7.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl8.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl9.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl10.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl11.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl12.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl13.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl14.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl15.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl16.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl17.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl18.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl19.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl20.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl21.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl22.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl23.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl24.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl25.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl26.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl27.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl28.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl29.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl30.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl31.jpg"/></figure>
+<figure class="fig"><img alt="" loading="lazy" src="assets/images/fl32.jpg"/></figure>
+</figure>
+<p class="center">&ndash;</p>
+<figure class="fig"><img alt="" height="1024" loading="lazy" src="assets/images/oneLife.jpg" width="393"/></figure>
+<p class="center">&ldquo;One life&rdquo;, Athens Greece, 2010, Oils on balsa wood.</p>
+<p class="center">&ndash;</p>
+<figure class="fig fig-wide"><img alt="" height="738" loading="lazy" src="assets/images/untitled.jpg" width="1024"/></figure>
+<p class="center">Untitled, oils on canvas, Athens 2005</p>
+<p class="center">&ndash;</p>
+<figure class="fig"><img alt="" height="1024" loading="lazy" src="assets/images/cosmicEgg.jpg" width="768"/></figure>
+<p class="center">&ldquo;Cosmic Egg&rdquo;, oils on canvas, 2005</p>
+<figure class="fig"><img alt="" height="1024" loading="lazy" src="assets/images/cosmicEgg1.jpg" width="768"/></figure>
+<p class="center">&ndash;</p>
+<figure class="fig"><img alt="" height="1024" loading="lazy" src="assets/images/uproot.jpg" width="768"/></figure>
+<p class="center">&ldquo;Uproot&rdquo; 2005, part of a series on trees and sailboats.</p>
+<p class="center">&ndash;</p>
+<figure class="fig"><img alt="" height="829" loading="lazy" src="assets/images/flowerOfLife.jpg" width="1024"/></figure>
+<p class="center">&ldquo;Flower of life&rdquo; 2004</p>
+<p class="center">&ndash;</p>
+
+
+</div>
+</main>
+<script src="js/nav.js"></script>
+</body>
+</html>
